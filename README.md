@@ -42,6 +42,27 @@ print(page.status)
 print(page.css_first("title::text"))
 ```
 
+## Bright Data MCP server
+
+This repo ships a project-scoped MCP config (`.mcp.json`) that connects Claude
+Code to the [Bright Data MCP server](https://github.com/brightdata/brightdata-mcp)
+over SSE. The API token is read from the `BRIGHTDATA_API_TOKEN` environment
+variable so it never gets committed:
+
+```bash
+export BRIGHTDATA_API_TOKEN=<your-api-token>
+```
+
+With that set, Claude Code picks up the server automatically when you open
+this project (approve the project MCP config when prompted). To install it
+user-wide instead of per-project:
+
+```bash
+claude mcp add --transport sse --scope user brightdata "https://mcp.brightdata.com/sse?token=<your-api-token>"
+```
+
+Verify with `claude mcp list`.
+
 ## Notes
 
 `scrapling[all]` pulls in the `fetchers`, `ai`, and `shell` extras (Playwright,
