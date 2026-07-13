@@ -1,0 +1,474 @@
+[
+ {
+  "id": 128,
+  "name": "اسباب بازی توپ و طعمه سگ",
+  "slug": "balls-chasers",
+  "parent": 87,
+  "count": 4,
+  "permalink": "https://bamipet.com/dog-category/toys/balls-chasers/"
+ },
+ {
+  "id": 182,
+  "name": "اسباب بازی توپ و طعمه گربه",
+  "slug": "cat-balls-chasers",
+  "parent": 137,
+  "count": 3,
+  "permalink": "https://bamipet.com/cat-category/cat-toys/cat-balls-chasers/"
+ },
+ {
+  "id": 130,
+  "name": "اسباب بازی دندانی سگ",
+  "slug": "dental-toys",
+  "parent": 87,
+  "count": 5,
+  "permalink": "https://bamipet.com/dog-category/toys/dental-toys/"
+ },
+ {
+  "id": 87,
+  "name": "اسباب بازی سگ",
+  "slug": "toys",
+  "parent": 251,
+  "count": 20,
+  "permalink": "https://bamipet.com/dog-category/toys/"
+ },
+ {
+  "id": 132,
+  "name": "اسباب بازی عروسکی سگ",
+  "slug": "doll-toys",
+  "parent": 87,
+  "count": 12,
+  "permalink": "https://bamipet.com/dog-category/toys/doll-toys/"
+ },
+ {
+  "id": 180,
+  "name": "اسباب بازی عروسکی گربه",
+  "slug": "plush-mice",
+  "parent": 137,
+  "count": 14,
+  "permalink": "https://bamipet.com/cat-category/cat-toys/plush-mice/"
+ },
+ {
+  "id": 186,
+  "name": "اسباب بازی کت نیپ دار گربه",
+  "slug": "catnip-toys",
+  "parent": 137,
+  "count": 15,
+  "permalink": "https://bamipet.com/cat-category/cat-toys/catnip-toys/"
+ },
+ {
+  "id": 137,
+  "name": "اسباب بازی گربه",
+  "slug": "cat-toys",
+  "parent": 78,
+  "count": 18,
+  "permalink": "https://bamipet.com/cat-category/cat-toys/"
+ },
+ {
+  "id": 86,
+  "name": "اکسسوری سگ",
+  "slug": "accessories",
+  "parent": 251,
+  "count": 1,
+  "permalink": "https://bamipet.com/dog-category/accessories/"
+ },
+ {
+  "id": 110,
+  "name": "بالم و کرم و اسپری سگ",
+  "slug": "balm-cream-spray",
+  "parent": 85,
+  "count": 5,
+  "permalink": "https://bamipet.com/dog-category/healts-pharmacy/balm-cream-spray/"
+ },
+ {
+  "id": 167,
+  "name": "بالم و کرم و اسپری گربه",
+  "slug": "cream-spray",
+  "parent": 139,
+  "count": 5,
+  "permalink": "https://bamipet.com/cat-category/healts/cream-spray/"
+ },
+ {
+  "id": 80,
+  "name": "بامی آف",
+  "slug": "bamioff",
+  "parent": 0,
+  "count": 1,
+  "permalink": "https://bamipet.com/bamioff/"
+ },
+ {
+  "id": 189,
+  "name": "بهداشت و سلامت جوندگان",
+  "slug": "exotic-healts-pharmacy",
+  "parent": 81,
+  "count": 1,
+  "permalink": "https://bamipet.com/exotic/exotic-healts-pharmacy/"
+ },
+ {
+  "id": 85,
+  "name": "بهداشت و سلامت سگ",
+  "slug": "healts-pharmacy",
+  "parent": 251,
+  "count": 20,
+  "permalink": "https://bamipet.com/dog-category/healts-pharmacy/"
+ },
+ {
+  "id": 139,
+  "name": "بهداشت و سلامت گربه",
+  "slug": "healts",
+  "parent": 78,
+  "count": 22,
+  "permalink": "https://bamipet.com/cat-category/healts/"
+ },
+ {
+  "id": 79,
+  "name": "پرندگان",
+  "slug": "birds-category",
+  "parent": 0,
+  "count": 2,
+  "permalink": "https://bamipet.com/birds-category/"
+ },
+ {
+  "id": 154,
+  "name": "تشویقی بستنی گربه",
+  "slug": "lickable",
+  "parent": 141,
+  "count": 15,
+  "permalink": "https://bamipet.com/cat-category/cat-treat/lickable/"
+ },
+ {
+  "id": 96,
+  "name": "تشویقی سفت سگ",
+  "slug": "hard-treats",
+  "parent": 83,
+  "count": 16,
+  "permalink": "https://bamipet.com/dog-category/treats/hard-treats/"
+ },
+ {
+  "id": 83,
+  "name": "تشویقی سگ",
+  "slug": "treats",
+  "parent": 251,
+  "count": 37,
+  "permalink": "https://bamipet.com/dog-category/treats/"
+ },
+ {
+  "id": 94,
+  "name": "تشویقی فریزدراید سگ",
+  "slug": "freeze-dried-treats",
+  "parent": 83,
+  "count": 9,
+  "permalink": "https://bamipet.com/dog-category/treats/freeze-dried-treats/"
+ },
+ {
+  "id": 155,
+  "name": "تشویقی کت نیپ دار گربه",
+  "slug": "cat-grass",
+  "parent": 141,
+  "count": 2,
+  "permalink": "https://bamipet.com/cat-category/cat-treat/cat-grass/"
+ },
+ {
+  "id": 141,
+  "name": "تشویقی گربه",
+  "slug": "cat-treat",
+  "parent": 78,
+  "count": 24,
+  "permalink": "https://bamipet.com/cat-category/cat-treat/"
+ },
+ {
+  "id": 97,
+  "name": "تشویقی نرم سگ",
+  "slug": "soft-treats",
+  "parent": 83,
+  "count": 12,
+  "permalink": "https://bamipet.com/dog-category/treats/soft-treats/"
+ },
+ {
+  "id": 99,
+  "name": "جای خواب سگ",
+  "slug": "beds",
+  "parent": 84,
+  "count": 1,
+  "permalink": "https://bamipet.com/dog-category/supplies/beds/"
+ },
+ {
+  "id": 81,
+  "name": "جوندگان",
+  "slug": "exotic",
+  "parent": 0,
+  "count": 2,
+  "permalink": "https://bamipet.com/exotic/"
+ },
+ {
+  "id": 150,
+  "name": "خاک بنتونیت ساده گربه",
+  "slug": "bentonite",
+  "parent": 142,
+  "count": 3,
+  "permalink": "https://bamipet.com/cat-category/litter/bentonite/"
+ },
+ {
+  "id": 149,
+  "name": "خاک بنتونیت کربن دار گربه",
+  "slug": "carbon-bentonite",
+  "parent": 142,
+  "count": 5,
+  "permalink": "https://bamipet.com/cat-category/litter/carbon-bentonite/"
+ },
+ {
+  "id": 142,
+  "name": "خاک گربه",
+  "slug": "litter",
+  "parent": 78,
+  "count": 8,
+  "permalink": "https://bamipet.com/cat-category/litter/"
+ },
+ {
+  "id": 410,
+  "name": "خرید غذای فریز دراید گربه",
+  "slug": "cat-freeze-dried",
+  "parent": 143,
+  "count": 3,
+  "permalink": "https://bamipet.com/cat-category/cat-food/cat-freeze-dried/"
+ },
+ {
+  "id": 309,
+  "name": "خمیر مالت گربه",
+  "slug": "malt",
+  "parent": 170,
+  "count": 2,
+  "permalink": "https://bamipet.com/cat-category/healts/vitamins-supplements/malt/"
+ },
+ {
+  "id": 111,
+  "name": "دستمال مرطوب سگ",
+  "slug": "wet-wipe",
+  "parent": 85,
+  "count": 2,
+  "permalink": "https://bamipet.com/dog-category/healts-pharmacy/wet-wipe/"
+ },
+ {
+  "id": 168,
+  "name": "دستمال مرطوب گربه",
+  "slug": "wetwipe",
+  "parent": 139,
+  "count": 2,
+  "permalink": "https://bamipet.com/cat-category/healts/wetwipe/"
+ },
+ {
+  "id": 251,
+  "name": "سگ",
+  "slug": "dog-category",
+  "parent": 0,
+  "count": 232,
+  "permalink": "https://bamipet.com/dog-category/"
+ },
+ {
+  "id": 106,
+  "name": "شامپو سگ",
+  "slug": "shampoo",
+  "parent": 85,
+  "count": 5,
+  "permalink": "https://bamipet.com/dog-category/healts-pharmacy/shampoo/"
+ },
+ {
+  "id": 163,
+  "name": "شامپو گربه",
+  "slug": "cat-shampoo",
+  "parent": 139,
+  "count": 7,
+  "permalink": "https://bamipet.com/cat-category/healts/cat-shampoo/"
+ },
+ {
+  "id": 161,
+  "name": "ظرف خاک گربه",
+  "slug": "litter-boxes",
+  "parent": 140,
+  "count": 2,
+  "permalink": "https://bamipet.com/cat-category/cat-supplie/litter-boxes/"
+ },
+ {
+  "id": 103,
+  "name": "ظرف غذا و آب سگ",
+  "slug": "water-food-bowl",
+  "parent": 84,
+  "count": 1,
+  "permalink": "https://bamipet.com/dog-category/supplies/water-food-bowl/"
+ },
+ {
+  "id": 160,
+  "name": "ظرف غذا و آب گربه",
+  "slug": "water-food",
+  "parent": 140,
+  "count": 1,
+  "permalink": "https://bamipet.com/cat-category/cat-supplie/water-food/"
+ },
+ {
+  "id": 144,
+  "name": "غذای بچه گربه",
+  "slug": "cat-starter-food",
+  "parent": 143,
+  "count": 16,
+  "permalink": "https://bamipet.com/cat-category/cat-food/cat-starter-food/"
+ },
+ {
+  "id": 90,
+  "name": "غذای تر سگ",
+  "slug": "wet-food",
+  "parent": 82,
+  "count": 33,
+  "permalink": "https://bamipet.com/dog-category/food/wet-food/"
+ },
+ {
+  "id": 145,
+  "name": "غذای تر گربه",
+  "slug": "cat-wet-food",
+  "parent": 143,
+  "count": 92,
+  "permalink": "https://bamipet.com/cat-category/cat-food/cat-wet-food/"
+ },
+ {
+  "id": 89,
+  "name": "غذای توله سگ",
+  "slug": "starter-food",
+  "parent": 82,
+  "count": 21,
+  "permalink": "https://bamipet.com/dog-category/food/starter-food/"
+ },
+ {
+  "id": 192,
+  "name": "غذای جوندگان",
+  "slug": "exotic-food",
+  "parent": 81,
+  "count": 1,
+  "permalink": "https://bamipet.com/exotic/exotic-food/"
+ },
+ {
+  "id": 92,
+  "name": "غذای خشک سگ",
+  "slug": "dry-food",
+  "parent": 82,
+  "count": 84,
+  "permalink": "https://bamipet.com/dog-category/food/dry-food/"
+ },
+ {
+  "id": 277,
+  "name": "غذای خشک فله سگ",
+  "slug": "dry-food-bulk",
+  "parent": 82,
+  "count": 3,
+  "permalink": "https://bamipet.com/dog-category/food/dry-food-bulk/"
+ },
+ {
+  "id": 278,
+  "name": "غذای خشک فله گربه",
+  "slug": "dry-cat-food-bulk",
+  "parent": 143,
+  "count": 7,
+  "permalink": "https://bamipet.com/cat-category/cat-food/dry-cat-food-bulk/"
+ },
+ {
+  "id": 147,
+  "name": "غذای خشک گربه",
+  "slug": "cat-dry-food",
+  "parent": 143,
+  "count": 96,
+  "permalink": "https://bamipet.com/cat-category/cat-food/cat-dry-food/"
+ },
+ {
+  "id": 91,
+  "name": "غذای درمانی سگ",
+  "slug": "vetrinary-diet",
+  "parent": 82,
+  "count": 2,
+  "permalink": "https://bamipet.com/dog-category/food/vetrinary-diet/"
+ },
+ {
+  "id": 146,
+  "name": "غذای درمانی گربه",
+  "slug": "veterinary-diets",
+  "parent": 143,
+  "count": 17,
+  "permalink": "https://bamipet.com/cat-category/cat-food/veterinary-diets/"
+ },
+ {
+  "id": 82,
+  "name": "غذای سگ",
+  "slug": "food",
+  "parent": 251,
+  "count": 151,
+  "permalink": "https://bamipet.com/dog-category/food/"
+ },
+ {
+  "id": 409,
+  "name": "غذای فریز دراید سگ",
+  "slug": "freeze-dried",
+  "parent": 82,
+  "count": 5,
+  "permalink": "https://bamipet.com/dog-category/food/freeze-dried/"
+ },
+ {
+  "id": 143,
+  "name": "غذای گربه",
+  "slug": "cat-food",
+  "parent": 78,
+  "count": 216,
+  "permalink": "https://bamipet.com/cat-category/cat-food/"
+ },
+ {
+  "id": 124,
+  "name": "قلاده سگ",
+  "slug": "dog-collars",
+  "parent": 86,
+  "count": 1,
+  "permalink": "https://bamipet.com/dog-category/accessories/dog-collars/"
+ },
+ {
+  "id": 78,
+  "name": "گربه",
+  "slug": "cat-category",
+  "parent": 0,
+  "count": 298,
+  "permalink": "https://bamipet.com/cat-category/"
+ },
+ {
+  "id": 191,
+  "name": "لوازم نگهداری جوندگان",
+  "slug": "exotic-supplies",
+  "parent": 81,
+  "count": 1,
+  "permalink": "https://bamipet.com/exotic/exotic-supplies/"
+ },
+ {
+  "id": 84,
+  "name": "لوازم نگهداری سگ",
+  "slug": "supplies",
+  "parent": 251,
+  "count": 6,
+  "permalink": "https://bamipet.com/dog-category/supplies/"
+ },
+ {
+  "id": 140,
+  "name": "لوازم نگهداری گربه",
+  "slug": "cat-supplie",
+  "parent": 78,
+  "count": 11,
+  "permalink": "https://bamipet.com/cat-category/cat-supplie/"
+ },
+ {
+  "id": 113,
+  "name": "ویتامین و ممکل سگ",
+  "slug": "vitamins",
+  "parent": 85,
+  "count": 7,
+  "permalink": "https://bamipet.com/dog-category/healts-pharmacy/vitamins/"
+ },
+ {
+  "id": 170,
+  "name": "ویتامین و ممکل ها گربه",
+  "slug": "vitamins-supplements",
+  "parent": 139,
+  "count": 6,
+  "permalink": "https://bamipet.com/cat-category/healts/vitamins-supplements/"
+ }
+]
